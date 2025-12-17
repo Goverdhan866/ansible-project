@@ -1,6 +1,7 @@
-[mysql]
-172.31.16.122
+[FRONTEND]
+172.31.5.68
 
-[mysql:vars]
-ansible_user={{ ansible_user}}
-ansible_password={{ ansible_password}}
+[FRONTEND:vars]
+ansible_user=ubuntu
+ansible_password=I@mstorageadmin1
+
